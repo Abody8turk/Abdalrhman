@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>عبدالرحمن</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- الشريط الجانبي -->
+  <aside class="sidebar" id="sidebar" aria-hidden="false">
+    <div>
+      <div class="header">
+        <img src="images/me.png" alt="Abody" />
+        <div class="info">
+          <strong>Abdalrhman</strong><br />
+          Web Dev
+        </div>
+      </div>
+
+      <nav class="menu" aria-label="التنقل">
+        <div class="menu-item active" data-section="home" role="button" tabindex="0">
+          <i class="fas fa-home"></i><span>أنا</span>
+        </div>
+        <div class="menu-item" data-section="projects" role="button" tabindex="0">
+          <i class="fas fa-chart-bar"></i><span>مشاريعي</span>
+        </div>
+      </nav>
+    </div>
+
+    <div class="bottom">
+      <div class="menu-item" id="logout-btn" role="button" tabindex="0">
+        <i class="fas fa-sign-out-alt"></i><span>تسجيل خروج</span>
+      </div>
+
+      <div class="toggle-theme">
+        <i class="fas fa-moon"></i><span>الوضع الليلي</span>
+        <label class="switch" aria-label="تبديل الثيم">
+          <input type="checkbox" id="theme-toggle" />
+        </label>
+      </div>
+
+      <div class="toggle-sidebar desktop-only" role="button" tabindex="0" aria-label="تصغير الشريط الجانبي">
+        <i class="fas fa-angle-double-left" id="collapse-icon"></i><span>تسكير</span>
+      </div>
+    </div>
+  </aside>
+
+  <!-- خلفية الأوف-كانفس للموبايل -->
+  <div class="backdrop" id="backdrop" aria-hidden="true"></div>
+
+  <!-- المحتوى -->
+  <main class="main-content" id="main">
+    <!-- شريط علوي للموبايل فقط -->
+    <div class="topbar mobile-only">
+      <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="فتح القائمة" aria-expanded="false">
+        <i class="fas fa-bars"></i>
+      </button>
+      <h1 class="brand">Abdalrhman Baaj</h1>
+    </div>
+
+    <!-- الصفحة الرئيسية (أنا) -->
+    <section id="home" class="page visible" aria-label="الصفحة الرئيسية">
+      <div class="welcome-message">
+        <h1 class="desktop-only">Abdalrhman Baaj</h1>
+        <p>
+          "أنا عبد الرحمن بعاج، شغفي هو عالم التقنية والإبداع.
+          أؤمن إنو النجاح ما بيجي بالصدفة، بل بالعمل المستمر، الصبر،
+          والإصرار على تحويل الأفكار لواقع.
+          بحاول دايمًا أتعلم شي جديد وأطوّر نفسي،
+          وبشوف إنو أعظم إنجاز هو إنك تترك أثر طيب عند الناس."
+        </p>
+      </div>
+
+      <div class="home-sections">
+        <!-- أزرار سريعة -->
+        <div class="cta-row">
+          <a class="btn" href="mailto:abdalrhman@example.com">
+            <i class="fa-solid fa-paper-plane"></i> تواصل معي
+          </a>
+          <a class="btn outline" href="files/CV-Abdalrhman.pdf" download>
+            <i class="fa-solid fa-file-arrow-down"></i> تحميل السيرة الذاتية
+          </a>
+        </div>
+
+        <!-- معلومات مختصرة -->
+        <ul class="profile-meta">
+          <li><i class="fa-solid fa-location-dot"></i> إسطنبول، تركيا</li>
+          <li><i class="fa-solid fa-briefcase"></i> Web Developer (Full-Stack)</li>
+          <li><i class="fa-solid fa-envelope"></i> alsybaybwd@gmail.com</li>
+        </ul>
+
+        <!-- عدّادات/حالة -->
+        <div class="stats">
+          <div class="stat">
+            <span class="num" data-target="3">3</span>
+            <span class="lbl">سنوات خبرة</span>
+          </div>
+          <div class="stat">
+            <span class="num" data-target="15">37</span>
+            <span class="lbl">مشروع منجّز</span>
+          </div>
+          <div class="stat">
+            <span class="pill online"><i class="fa-solid fa-circle"></i> متاح للعمل</span>
+          </div>
+        </div>
+
+        <!-- مهارات -->
+        <div class="skills">
+          <span class="chip">HTML</span>
+          <span class="chip">CSS</span>
+          <span class="chip">JavaScript</span>
+          <span class="chip">React</span>
+          <span class="chip">Node.js</span>
+          <span class="chip">Tailwind</span>
+          <span class="chip">Git</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- مشاريعي -->
+    <section id="projects" class="page" aria-label="مشاريعي">
+      <h2 class="section-title">مشاريعي</h2>
+
+      <div class="grid">
+        <!-- 1) بورتفوليو -->
+        <div class="card">
+          <div class="card-head">
+            <h3>بورتفوليو شخصي</h3>
+            <span class="badge">UI/UX</span>
+          </div>
+          <p>واجهة بورتفوليو نظيفة وسريعة لعرض أعمالي ومعلومات التواصل.</p>
+          <div class="card-actions">
+            <a class="btn" href="https://github.com/abody8turk/Portfolio-G" target="_blank" rel="noopener">
+              <i class="fa-brands fa-github"></i> الكود
+            </a>
+            <a class="btn outline" href="https://abody8turk.github.io/Portfolio-G/" target="_blank" rel="noopener">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i> عرض حي
+            </a>
+          </div>
+        </div>
+
+        <!-- 2) موبيليا -->
+        <div class="card">
+          <div class="card-head">
+            <h3>موقع موبيليا</h3>
+            <span class="badge">Business</span>
+          </div>
+          <p>موقع لشركة أثاث (موبيليا) مع أقسام للمنتجات والتواصل.</p>
+          <div class="card-actions">
+            <a class="btn" href="https://github.com/abody8turk/AlsibaiWood1" target="_blank" rel="noopener">
+              <i class="fa-brands fa-github"></i> الكود
+            </a>
+            <a class="btn outline" href="https://abody8turk.github.io/AlsibaiWood1/" target="_blank" rel="noopener">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i> عرض حي
+            </a>
+          </div>
+        </div>
+
+        <!-- 3) مطعم -->
+        <div class="card">
+          <div class="card-head">
+            <h3>موقع مطعم</h3>
+            <span class="badge">Landing</span>
+          </div>
+          <p>صفحة هبوط لمطعم مع قائمة بسيطة وأزرار طلب سريعة.</p>
+          <div class="card-actions">
+            <a class="btn" href="https://github.com/abody8turk/Restaurant-1" target="_blank" rel="noopener">
+              <i class="fa-brands fa-github"></i> الكود
+            </a>
+            <a class="btn outline" href="https://abody8turk.github.io/Restaurant-1/" target="_blank" rel="noopener">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i> عرض حي
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- سكربت خارجي -->
+  <script src="script.js"></script>
+</body>
+</html>
